@@ -1,0 +1,255 @@
+/* Direction 1 – Sovereign Architectural */
+.hero{position:relative;background:var(--navy);color:var(--ivory)}
+.frame{position:absolute;inset:22px;border:1px solid var(--champ-line);pointer-events:none}
+.frame::after{content:"";position:absolute;inset:6px;border:1px solid var(--champ-line-soft)}
+.hero-header .bar{height:118px;display:flex;align-items:center;justify-content:space-between;padding-top:14px}
+.hero .brand img{height:27px}
+.hero .nav a{color:var(--lav)}
+.nav-rule{height:1px;background:var(--champ-line-soft)}
+.hero-body{display:grid;grid-template-columns:4fr 1px 8fr;column-gap:0;padding:132px 0 150px;align-items:stretch}
+.lockup{padding-right:64px;display:flex;flex-direction:column;justify-content:center}
+.lockup-mark{height:92px;width:auto;align-self:flex-start}
+.lockup .firm{margin-top:40px;font-size:27px;line-height:1.2;letter-spacing:.012em;color:var(--ivory)}
+.lockup .tagline{margin-top:14px;font-size:15.5px;letter-spacing:.045em;color:var(--lav)}
+.vline{width:1px;background:var(--champ-line);align-self:center;height:318px}
+.statement{padding-left:88px;display:flex;align-items:center}
+.statement .lede{font-size:62px;line-height:1.14;letter-spacing:-.002em;color:var(--ivory);max-width:760px;text-wrap:balance}
+
+/* disciplines */
+.disciplines{display:grid;grid-template-columns:repeat(3,1fr);padding-top:104px}
+.disc{border-top:1px solid var(--navy);padding:26px 56px 0 0;position:relative}
+.disc + .disc{padding-left:56px}
+.disc + .disc::after{content:"";position:absolute;left:0;top:34px;bottom:6px;width:1px;background:#D9D1C3}
+.disc + .disc::before{content:"";position:absolute;left:-1px;top:0;width:1px;height:0}
+.disc .idx{display:block;font-family:"Bodoni Moda",serif;font-variation-settings:"opsz" 18;font-size:17px;letter-spacing:.08em;color:var(--purple);line-height:1}
+.disc h2{margin-top:30px;font-size:34px;line-height:1.15;letter-spacing:.004em}
+.disc p{margin-top:16px;color:var(--ink);font-size:17.5px;line-height:1.68;max-width:330px}
+.more{padding:84px 0 112px;font-size:16.5px;letter-spacing:.02em}
+
+/* closing */
+.closing{background:var(--navy-deep);padding:64px 0}
+.closing-frame{position:relative;border:1px solid var(--champ-line);padding:7px}
+.closing-frame::before{content:"";position:absolute;inset:6px;border:1px solid var(--champ-line-soft);pointer-events:none}
+.closing-frame{display:block}
+.closing-frame p{position:relative}
+.closing .closing-frame{padding:62px 40px 60px;text-align:center}
+.closing-line{font-size:40px;line-height:1.2;color:var(--ivory);letter-spacing:.004em}
+.closing-mail{margin-top:22px;font-size:16.5px;letter-spacing:.03em;color:var(--lav)}
+.closing-mail a{color:var(--ivory);border-bottom-color:rgba(216,206,188,.55)}
+
+/* ---------- Leadership ---------- */
+.interior main{padding-bottom:120px}
+.page-head{padding:92px 0 40px;border-bottom:1px solid var(--navy)}
+.page-head h1{font-size:56px;line-height:1.08;letter-spacing:-.002em}
+.person{display:grid;grid-template-columns:4fr 8fr;padding-top:72px}
+.person-id{padding-right:56px;border-right:1px solid #D9D1C3}
+.person-id h2{font-size:38px;line-height:1.12;letter-spacing:.002em}
+.person-id .title{margin-top:12px;font-size:17px;letter-spacing:.03em;color:var(--ink)}
+.id-rule{display:block;width:56px;height:1px;background:var(--navy);margin-top:30px}
+.bio{padding-left:88px;max-width:calc(88px + 640px);color:var(--ink);font-size:18.5px;line-height:1.78;text-align:left}
+.bio p + p{margin-top:24px}
+.advisors{display:grid;grid-template-columns:4fr 8fr;margin-top:96px;border-top:1px solid var(--navy);border-bottom:1px solid #D9D1C3;padding:44px 0 48px}
+.advisors-head{font-size:30px;line-height:1.15;padding-right:56px}
+.advisors-text{padding-left:88px;max-width:calc(88px + 640px);color:var(--ink);font-size:18.5px;line-height:1.78}
+.site-footer.ruled{border-top:1px solid var(--hair-ivory)}
+
+/* ---------- iPhone ---------- */
+@media (max-width:700px){
+  .wrap{width:calc(100% - 64px)}
+  .frame{inset:12px}
+  .frame::after{inset:4px}
+  .hero-header .bar{height:92px;padding-top:8px}
+  .hero .brand img{height:22px}
+  .hero .nav{gap:22px}
+  .hero .nav a{font-size:14px}
+  .hero-body{grid-template-columns:1fr;padding:64px 0 72px}
+  .lockup{padding-right:0}
+  .lockup-mark{height:62px}
+  .lockup .firm{margin-top:26px;font-size:22px}
+  .lockup .tagline{margin-top:10px;font-size:14px}
+  .vline{display:none}
+  .statement{padding-left:0;margin-top:52px;padding-top:44px;border-top:1px solid var(--champ-line-soft)}
+  .statement .lede{font-size:37px;line-height:1.16}
+  .disciplines{grid-template-columns:1fr;padding-top:64px;gap:0}
+  .disc{padding:24px 0 36px}
+  .disc + .disc{padding-left:0;border-top:1px solid #D9D1C3;padding-top:32px}
+  .disc + .disc::after{display:none}
+  .disc h2{margin-top:20px;font-size:30px}
+  .disc p{max-width:none;font-size:17px}
+  .more{padding:28px 0 72px}
+  .closing{padding:36px 0}
+  .closing .closing-frame{padding:46px 20px 44px}
+  .closing-line{font-size:22px;white-space:nowrap}
+  .site-footer .foot{grid-template-columns:1fr;gap:18px;justify-items:center;text-align:center;padding:44px 0 22px}
+  .foot-mail{text-align:center}
+  .foot-brand{flex-direction:column;gap:12px}
+  .foot-brand span{border-left:none;padding-left:0}
+  .foot-meta{white-space:nowrap;font-size:13.5px;letter-spacing:.01em}
+  .legal{padding-bottom:40px}
+}
+
+/* ---------- Fact Checker contrast fix: tagline on Royal Navy ---------- */
+.lockup .tagline{color:#EAE5DD;font-weight:450}
+
+/* ---------- What We Do ---------- */
+.wwd-intro{padding-top:64px}
+.wwd-lead{max-width:760px;font-family:"Bodoni Moda",serif;font-weight:400;font-variation-settings:"opsz" 18;font-size:31px;line-height:1.38;letter-spacing:.001em;color:var(--navy);text-align:left}
+.bands{margin-top:88px}
+.band{display:grid;grid-template-columns:4fr 8fr;border-top:1px solid var(--navy);padding:40px 0 46px}
+.band + .band{border-top-color:#D9D1C3}
+.band:last-child{border-bottom:1px solid #D9D1C3}
+.band-label{padding-right:56px}
+.band .idx{display:block;font-family:"Bodoni Moda",serif;font-variation-settings:"opsz" 18;font-size:17px;letter-spacing:.08em;color:var(--purple);line-height:1}
+.band h2{margin-top:22px;font-size:34px;line-height:1.15;letter-spacing:.004em}
+.band p{padding-left:88px;max-width:calc(88px + 640px);margin-top:44px;color:var(--ink);font-size:18.5px;line-height:1.78;text-align:left}
+.wwd-mail{display:grid;grid-template-columns:4fr 8fr;margin-top:64px;font-size:17px;letter-spacing:.02em}
+.wwd-mail a{grid-column:2;justify-self:start;margin-left:88px;color:var(--navy);border-bottom:1px solid rgba(43,27,90,.38);padding-bottom:3px}
+
+/* ---------- Contact ---------- */
+.contact-stage{padding-top:80px}
+.contact-frame{position:relative;border:1px solid rgba(43,27,90,.46);padding:8px}
+.contact-frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(43,27,90,.18);pointer-events:none}
+.contact-grid{position:relative;display:grid;grid-template-columns:4fr 8fr;padding:96px 72px 100px 64px;min-height:520px}
+.contact-side{padding-right:56px;border-right:1px solid #D9D1C3;display:flex;flex-direction:column;justify-content:space-between}
+.contact-mark{height:64px;width:auto;align-self:flex-start}
+.contact-side address{font-style:normal;margin-top:64px;color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:.015em}
+.contact-main{padding-left:80px;display:flex;flex-direction:column;justify-content:center}
+.contact-note{font-family:"Bodoni Moda",serif;font-weight:400;font-variation-settings:"opsz" 18;font-size:34px;line-height:1.36;color:var(--navy);max-width:640px;text-align:left}
+.contact .mail{margin-top:44px;font-size:19px;letter-spacing:.025em}
+.contact .mail a{color:var(--navy);border-bottom:1px solid rgba(43,27,90,.38);padding-bottom:3px}
+
+/* ---------- Tablet and small laptop ---------- */
+@media (max-width:1200px) and (min-width:701px){
+  .site-footer .foot{grid-template-columns:1fr;row-gap:16px;justify-items:center;text-align:center;padding:48px 0 24px}
+  .foot-brand{flex-direction:column;gap:12px}
+  .foot-brand span{border-left:none;padding-left:0}
+  .foot-meta{justify-content:center}
+  .foot-mail{text-align:center}
+}
+@media (max-width:1180px) and (min-width:981px){
+  .wrap{width:calc(100% - 128px)}
+  .lockup{padding-right:44px}
+  .lockup .tagline{white-space:nowrap;font-size:14.5px}
+  .statement{padding-left:56px}
+  .statement .lede{font-size:50px}
+  .disc{padding-right:36px}
+  .disc + .disc{padding-left:36px}
+  .person-id,.band-label{padding-right:40px}
+  .bio,.advisors-text,.band p{padding-left:56px}
+  .wwd-mail a{margin-left:56px}
+  .contact-grid{padding:80px 48px 84px 48px}
+  .contact-main{padding-left:56px}
+}
+@media (max-width:980px) and (min-width:701px){
+  .wrap{width:calc(100% - 112px)}
+  .frame{inset:16px}
+  .hero-header .bar{height:104px}
+  .hero-body{grid-template-columns:1fr;padding:84px 0 96px}
+  .lockup{padding-right:0}
+  .lockup-mark{height:80px}
+  .lockup .firm{margin-top:32px;font-size:25px}
+  .lockup .tagline{margin-top:12px;font-size:16px;white-space:nowrap}
+  .vline{display:none}
+  .statement{padding-left:0;margin-top:60px;padding-top:52px;border-top:1px solid var(--champ-line-soft)}
+  .statement .lede{font-size:50px;max-width:620px}
+  .disciplines{grid-template-columns:1fr;padding-top:80px}
+  .disc{padding:28px 0 40px}
+  .disc + .disc{padding-left:0;border-top:1px solid #D9D1C3;padding-top:36px}
+  .disc + .disc::after{display:none}
+  .disc h2{margin-top:22px}
+  .disc p{max-width:560px;font-size:18px}
+  .more{padding:36px 0 88px}
+  .closing{padding:52px 0}
+  .page-head{padding:72px 0 32px}
+  .page-head h1{font-size:48px}
+  .person,.advisors,.wwd-intro,.band,.wwd-mail{grid-template-columns:1fr}
+  .person{padding-top:56px}
+  .person-id{padding-right:0;border-right:none;padding-bottom:8px}
+  .bio,.advisors-text,.wwd-lead,.band p{padding-left:0;max-width:640px}
+  .advisors{margin-top:72px;grid-template-columns:1fr;gap:22px}
+  .advisors-head{padding-right:0}
+  .wwd-intro{padding-top:48px}
+  .bands{margin-top:64px}
+  .band{padding:32px 0 38px}
+  .band p{margin-top:18px}
+  .wwd-mail{margin-top:48px}
+  .wwd-mail a{grid-column:1;margin-left:0}
+  .contact-stage{padding-top:60px}
+  .contact-grid{grid-template-columns:1fr;padding:64px 48px 68px;min-height:0}
+  .contact-side{padding-right:0;border-right:none;flex-direction:row;align-items:flex-end;justify-content:space-between;padding-bottom:36px;border-bottom:1px solid #D9D1C3}
+  .contact-side address{margin-top:0;text-align:right}
+  .contact-main{padding-left:0;padding-top:44px}
+  .contact-note{font-size:31px}
+}
+
+/* ---------- iPhone interior + nav ---------- */
+@media (max-width:700px){
+  .nav a{white-space:nowrap}
+  .site-header .bar{height:84px}
+  .site-header .nav{gap:22px}
+  .site-header .nav a{font-size:14.5px}
+  .hero .nav a{white-space:nowrap}
+  .lockup .tagline{font-size:15px;letter-spacing:.04em;white-space:nowrap}
+  .interior main{padding-bottom:80px}
+  .page-head{padding:52px 0 26px}
+  .page-head h1{font-size:40px}
+  .person,.advisors,.wwd-intro,.band,.wwd-mail{grid-template-columns:1fr}
+  .person{padding-top:44px}
+  .person-id{padding-right:0;border-right:none}
+  .person-id h2{font-size:32px}
+  .bio,.advisors-text,.wwd-lead,.band p{padding-left:0;max-width:none}
+  .bio,.advisors-text{font-size:17.5px;line-height:1.74;margin-top:28px}
+  .advisors{margin-top:56px;gap:18px;padding:32px 0 36px}
+  .advisors-head{padding-right:0;font-size:28px}
+  .wwd-intro{padding-top:36px}
+  .wwd-lead{font-size:26px;line-height:1.4}
+  .bands{margin-top:48px}
+  .band{padding:28px 0 32px}
+  .band h2{font-size:30px;margin-top:16px}
+  .band p{margin-top:14px;font-size:17.5px;line-height:1.74}
+  .wwd-mail{margin-top:40px}
+  .wwd-mail a{grid-column:1;margin-left:0}
+  .contact-stage{padding-top:44px}
+  .contact-frame{padding:6px}
+  .contact-frame::before{inset:4px}
+  .contact-grid{grid-template-columns:1fr;padding:44px 26px 48px;min-height:0}
+  .contact-side{padding-right:0;border-right:none;padding-bottom:28px;border-bottom:1px solid #D9D1C3}
+  .contact-mark{height:48px}
+  .contact-side address{margin-top:28px;font-size:16px}
+  .contact-main{padding-left:0;padding-top:32px}
+  .contact-note{font-size:26px;line-height:1.38}
+  .contact .mail{margin-top:32px;font-size:17.5px}
+}
+@media (max-width:380px){
+  .wrap{width:calc(100% - 48px)}
+  .site-header .nav,.hero .nav{gap:16px}
+  .site-header .nav a,.hero .nav a{font-size:13.5px}
+  .foot-meta{white-space:normal;flex-wrap:wrap;justify-content:center;row-gap:4px}
+  .lockup .tagline{font-size:14px}
+  .statement .lede{font-size:34px}
+}
+
+@media (max-width:380px){
+  .closing-line{font-size:22px}
+}
+/* contact note: keep “work products” together on wider screens, but do not leave “sample” alone on a phone line */
+@media (max-width:700px){
+  .contact-note .nw{white-space:normal}
+}
+
+.contact-note{text-wrap:balance}
+
+/* fresh-eyes: keep names on one line on small laptops */
+@media (min-width:981px) and (max-width:1239px){
+  .person-id h2{white-space:nowrap;font-size:32px}
+  .lockup .firm{white-space:nowrap;font-size:23px}
+}
+
+/* fresh-eyes: give the Contact note room so “work products” is not split on iPhone */
+@media (max-width:700px){
+  .contact-grid{padding-left:16px;padding-right:16px}
+  .contact-note .nw{white-space:nowrap}
+}
+@media (max-width:380px){
+  .contact-note{font-size:24px}
+}

@@ -1,0 +1,75 @@
+/* GIG holding pages – Sovereign Architectural */
+html,body{height:100%}
+body.presence{background:var(--navy)}
+.presence-stage{position:relative;width:100%;height:100vh;height:100svh;min-height:0;display:flex;align-items:center;justify-content:center}
+.presence-lockup{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;transform:translateY(-26px);width:calc(100% - 128px)}
+.presence-mark{height:156px;width:auto}
+.presence-firm{margin-top:52px;font-size:44px;line-height:1.15;letter-spacing:.006em;color:var(--ivory);white-space:nowrap}
+.presence .tagline{margin-top:20px;font-size:18px;line-height:1.5;letter-spacing:.045em;color:#EAE5DD;font-weight:450;white-space:nowrap}
+.presence-rule{width:72px;height:1px;background:rgba(216,206,188,.78);margin:44px 0 34px}
+.presence-mail{font-size:18px;line-height:1.5;letter-spacing:.03em}
+.presence-mail a{display:inline-block;color:var(--ivory);border-bottom:1px solid rgba(216,206,188,.65);padding-bottom:3px;transition:border-color .2s}
+.presence-mail a:hover{border-bottom-color:var(--ivory)}
+a:focus-visible{outline:2px solid var(--champ);outline-offset:6px}
+.alternative .site-footer a:focus-visible{outline-color:var(--navy)}
+.presence-legal{position:absolute;left:0;right:0;bottom:66px;text-align:center;font-size:14px;line-height:1.5;letter-spacing:.03em;color:#DDD8E6}
+
+body.alternative{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;height:auto}
+.alternative-hero{flex:1 0 auto;display:flex;align-items:center}
+.alternative .hero-body{padding:72px 0 88px}
+.alternative .site-footer{flex:none}
+.alternative .site-footer .foot{padding:42px 0 24px}
+.alternative .legal{padding-bottom:34px}
+
+@media (max-width:700px){
+  .presence-lockup{transform:translateY(-24px);width:calc(100% - 64px)}
+  .presence-mark{height:104px}
+  .presence-firm{margin-top:40px;font-size:24px}
+  .presence .tagline{margin-top:14px;font-size:15px;letter-spacing:.04em}
+  .presence-rule{width:56px;margin:38px 0 30px}
+  .presence-mail{font-size:17px}
+  .presence-legal{bottom:46px;font-size:13px}
+  .alternative .hero-body{padding:48px 0 64px}
+  .alternative .lockup-mark{height:70px}
+  .alternative .statement{margin-top:44px;padding-top:36px}
+  .alternative .site-footer .foot{gap:14px;padding:30px 0 16px}
+  .alternative .legal{padding-bottom:26px;line-height:1.5}
+  .alternative .foot-meta{white-space:nowrap;flex-wrap:nowrap;justify-content:center}
+}
+@media (max-width:380px){
+  .presence-lockup{width:calc(100% - 56px)}
+  .presence-mark{height:96px}
+  .presence-firm{font-size:22px}
+  .presence .tagline{font-size:14px}
+  .alternative .foot-meta{font-size:12.5px;letter-spacing:0}
+  .alternative .foot-meta .sep{margin:0 .55em}
+}
+@media (max-height:640px) and (min-width:701px){
+  .presence-mark{height:104px}
+  .presence-firm{margin-top:28px;font-size:32px}
+  .presence-rule{margin:26px 0 22px}
+  .presence-legal{bottom:46px}
+  .alternative-hero{min-height:520px}
+}
+@media (max-height:700px) and (max-width:700px){
+  body.alternative{height:auto}
+  .alternative-hero{min-height:500px}
+}
+@media (max-height:560px) and (max-width:700px){
+  html,body.presence{height:auto}
+  .presence-stage{height:auto;min-height:600px;padding:60px 0 100px}
+}
+
+@media (max-width:700px){
+  .alternative .statement .lede{font-size:37px;line-height:1.16;text-wrap:balance}
+  .alternative .mobile-break{display:inline}
+}
+@media (max-width:380px){
+  .alternative .statement .lede{font-size:34px}
+  .alternative .lockup-mark{height:64px}
+  .alternative .hero-body{padding:40px 0 52px}
+  .alternative .statement{margin-top:36px;padding-top:30px}
+  .alternative .site-footer .foot{gap:12px;padding:26px 0 14px}
+  .alternative .legal{padding-bottom:22px}
+}
+.mobile-break{display:none}
